@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Shortmaker
+GenericName=Video splitter
+Comment=Split a video into 2:59 parts with title cards
+Exec=python3 /home/reto/Videos/shortmaker/shortmaker.py %F
+Icon=shortmaker
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+Keywords=video;split;short;youtube;shorts;
+MimeType=video/mp4;video/x-matroska;video/quicktime;video/webm;
+StartupNotify=true
